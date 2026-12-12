@@ -1,0 +1,25 @@
+# Quando uma Release nova é publicada, remonta o site (Vercel) para o botão de download mostrar a versão e o link novos.
+name: Atualizar site
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+permissions: {}
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Esperar o latest.json da Release ficar disponível
+        run: |
+          for i in $(seq 1 30); do
+            v=$(curl -fsSL https://github.com/${{ github.repository }}/releases/latest/download/latest.json | grep -o '"version": *"[^"]*"' | head -1)
+            echo "latest.json: $v"
+            case "$v" in *"${GITHUB_REF_NAME#v}"*) exit 0;; esac
+            [ "$GITHUB_EVENT_NAME" = workflow_dispatch ] && exit 0
+            sleep 20
+          done
+          echo "latest.json não mostrou a versão nova; remonta assim mesmo"
+      - name: Remontar o site na Vercel
+        env:
+          HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}
+        run: curl -fsS -X POST "$HOOK" > /dev/null && echo "site remontando"
