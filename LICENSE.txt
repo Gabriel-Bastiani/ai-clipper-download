@@ -1,5 +1,5 @@
 AI CLIPPER - LICENÇA DE USO DE SOFTWARE (EULA)
-Versão 1.0 - 23/11/2026
+Versão 1.1 - 28/12/2026
 
 Leia com atenção. Ao instalar ou usar o AI Clipper, você concorda com estes termos. Se não concordar, não instale.
 
@@ -9,8 +9,10 @@ acompanham. "Titular" é o autor e detentor de todos os direitos do Software (co
 "Você" é a pessoa que instala e usa o Software.
 
 2. O QUE VOCÊ PODE FAZER
-O Titular concede a você uma licença pessoal, gratuita, não exclusiva, intransferível e revogável para instalar e usar o
-Software nos seus próprios computadores, para criar, revisar e publicar clipes do conteúdo que você tem direito de usar.
+O Titular concede a você uma licença pessoal, não exclusiva, intransferível e revogável para instalar e usar o Software nos
+seus próprios computadores, para criar, revisar e publicar clipes do conteúdo que você tem direito de usar.
+Hoje o uso é gratuito. Recursos podem passar a ser pagos no futuro, com o aviso e as condições dos Termos de Uso
+(https://www.aiclipper.com.br/terms).
 
 3. O QUE VOCÊ NÃO PODE FAZER
 Sem autorização por escrito do Titular, você não pode:
@@ -30,11 +32,18 @@ imagem, e por seguir as regras de cada plataforma. A detecção de música prote
 garantem que um clipe esteja livre de reclamações.
 
 5. SEUS DADOS (LGPD)
-O Software roda inteiramente no seu computador. O Titular não recebe, não coleta e não armazena os seus vídeos, contas,
-chaves, criadores, decisões ou qualquer dado pessoal, e o Software não envia telemetria. A internet é usada apenas para:
-baixar o instalador, os programas e os modelos na instalação; verificar e baixar atualizações no repositório público de
-downloads (só o número da versão é consultado); e falar com as plataformas e serviços que você mesmo conectar (com as suas
-próprias chaves). Você é o controlador dos dados que tratar com o Software, inclusive dos dados de criadores que cadastrar.
+Os seus vídeos, clipes, transcrições, arquivos de autorização e chaves próprias ficam no seu computador. Os vídeos e clipes
+nunca passam pelo servidor do AI Clipper: vão direto para as plataformas que você conectar.
+Para usar o Software, você cria uma conta do AI Clipper. O servidor do AI Clipper guarda, ligados a essa conta, os dados do
+cadastro, os seus registros em texto (configurações, criadores, histórico, informações dos clipes e o que a IA aprendeu com
+as suas decisões), as conexões feitas sem chaves, criptografadas, e o que você escrever no Suporte e na Comunidade.
+O Software também envia ao servidor:
+a) fatos públicos sobre os canais que você clipa e lições gerais para a IA, sem registrar quem mandou;
+b) relatórios de erro, sem vídeos, chat, transcrições nem títulos. Você pode desligar esse envio em Configurar.
+Se você ligar a IA na nuvem, trechos das falas e do chat da live (sem o nome de quem escreveu) e imagens dos vídeos vão do seu
+computador direto para o serviço que você escolheu, nunca pelo servidor do AI Clipper.
+A lista completa, os motivos e os prazos estão na Política de Privacidade: https://www.aiclipper.com.br/privacy
+Você é o controlador dos dados que tratar no seu computador, inclusive dos dados de criadores que cadastrar.
 
 6. COMPONENTES DE TERCEIROS
 O Software usa e baixa componentes de terceiros (por exemplo Python, FFmpeg, Ollama, modelos de IA, bibliotecas de código
@@ -59,7 +68,18 @@ A licença termina automaticamente se você descumprir estes termos. Nesse caso,
 Esta licença é regida pelas leis do Brasil. Fica eleito o foro do domicílio do consumidor, quando a lei assim determinar.
 
 ---
-English summary (the Portuguese text above prevails): personal, free, non-transferable license to install and use AI Clipper
-on your own computers. No copying, redistribution, modification or reverse engineering. You are responsible for having the
-rights to the content you clip and publish. Everything runs locally; no data is sent to the author. Provided "as is",
-without warranty. Governed by the laws of Brazil.
+English summary (the Portuguese text above prevails): personal, non-transferable license to install and use AI Clipper on your
+own computers. It is free of charge today; features may become paid in the future, with the notice and conditions in the Terms
+of Service. No copying, redistribution, modification or reverse engineering. You are responsible for having the rights to the
+content you clip and publish. Your videos, clips and own keys stay on your computer. An AI Clipper account is required, and the
+server keeps your account, your text records and the connections made without keys; public facts about the channels you clip and
+error reports are also sent. Details: https://www.aiclipper.com.br/privacy. Provided "as is", without warranty. Governed by the
+laws of Brazil.
+
+Resumen en español (prevalece el texto en portugués): licencia personal e intransferible para instalar y usar AI Clipper en tus
+propias computadoras. Hoy es gratuita; algunas funciones pueden pasar a ser de pago en el futuro, con el aviso y las condiciones
+de los Términos de Servicio. No se permite copiar, redistribuir, modificar ni hacer ingeniería inversa. Eres responsable de tener
+los derechos del contenido que cortas y publicas. Tus videos, clips y claves propias se quedan en tu computadora. Se necesita una
+cuenta de AI Clipper, y el servidor guarda la cuenta, tus registros en texto y las conexiones hechas sin claves; también se envían
+datos públicos sobre los canales que cortas e informes de error. Detalles: https://www.aiclipper.com.br/privacy. Se ofrece "tal
+cual", sin garantía. Se rige por las leyes de Brasil.
