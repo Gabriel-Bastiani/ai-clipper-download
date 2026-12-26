@@ -1,5 +1,5 @@
 AI CLIPPER - LICENÇA DE USO DE SOFTWARE (EULA)
-Versão 1.1 - 28/12/2026
+Versão 1.1 - 26/12/2026
 
 Leia com atenção. Ao instalar ou usar o AI Clipper, você concorda com estes termos. Se não concordar, não instale.
 
@@ -38,7 +38,8 @@ Para usar o Software, você cria uma conta do AI Clipper. O servidor do AI Clipp
 cadastro, os seus registros em texto (configurações, criadores, histórico, informações dos clipes e o que a IA aprendeu com
 as suas decisões), as conexões feitas sem chaves, criptografadas, e o que você escrever no Suporte e na Comunidade.
 O Software também envia ao servidor:
-a) fatos públicos sobre os canais que você clipa e lições gerais para a IA, sem registrar quem mandou;
+a) fatos públicos sobre os canais que você clipa e lições gerais para a IA, sem o seu nome nem o seu e-mail: no lugar fica um
+código embaralhado;
 b) relatórios de erro, sem vídeos, chat, transcrições nem títulos. Você pode desligar esse envio em Configurar.
 Se você ligar a IA na nuvem, trechos das falas e do chat da live (sem o nome de quem escreveu) e imagens dos vídeos vão do seu
 computador direto para o serviço que você escolheu, nunca pelo servidor do AI Clipper.
