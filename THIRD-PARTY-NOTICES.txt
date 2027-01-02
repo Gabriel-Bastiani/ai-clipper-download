@@ -7,6 +7,7 @@ dos seus autores. Nenhum deles é modificado pelo AI Clipper.
 - React e React DOM - licença MIT - Copyright (c) Meta Platforms, Inc. and affiliates.
 - Lucide (lucide-react) - licença ISC - Copyright (c) Lucide Contributors.
 - Tailwind CSS (estilos gerados) - licença MIT - Copyright (c) Tailwind Labs, Inc.
+- qrcode-generator (código QR) - licença MIT - Copyright (c) Kazuhiko Arase.
 O texto das licenças MIT e ISC permite uso, cópia e distribuição desde que este aviso seja mantido.
 
 2) Baixados durante a instalação, direto das fontes oficiais (não são distribuídos pelo AI Clipper)
@@ -18,9 +19,14 @@ O texto das licenças MIT e ISC permite uso, cópia e distribuição desde que e
 - Faster-Whisper / modelos Whisper - MIT - transcrição.
 - Demucs (Meta) - MIT - separação de voz e música.
 - PANNs (Kong et al.) - MIT - detecção de música.
+- Kokoro-82M (hexgrad) - Apache-2.0 - voz do Maestro, baixada no primeiro uso. Roda com kokoro-onnx (MIT), ONNX Runtime (MIT),
+  phonemizer (GPL-3.0) e eSpeak NG (GPL-3.0).
 - Bibliotecas Python listadas em backend\requirements.lock.txt (FastAPI, Uvicorn, SQLAlchemy, PyTorch, yt-dlp,
   Streamlink, shazamio, httpx, google-api-python-client, entre outras), cada uma com a sua licença, instaladas do PyPI.
 
-3) Serviços usados só se você conectar, com as suas próprias contas e chaves
-YouTube Data API, Google Drive API, TikTok for Developers, Twitch API, Telegram Bot API, X API, Google Notícias (RSS).
+3) Serviços de terceiros
+Com as suas contas ou chaves, só se você conectar: YouTube Data API, YouTube Analytics API, Google Drive API, TikTok for
+Developers, Meta Graph API (Instagram e Facebook), Telegram Bot API, X API, Brave Search API e IA na nuvem (Gemini, Claude ou
+OpenAI).
+Sem conta nem chave sua, conforme o recurso usado: Twitch, Kick, Google Notícias (RSS), DuckDuckGo e Shazam.
 O uso de cada serviço segue os termos do respectivo provedor.
