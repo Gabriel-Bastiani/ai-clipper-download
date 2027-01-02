@@ -8,7 +8,7 @@
 - IA local escolhe os melhores momentos, um juiz com visão confere, e gera clipes 9:16 legendados com título, gancho e hashtags.
 - Você escolhe o enquadramento e a capa de cada clipe.
 - Detecta e tira música protegida, mantendo a voz.
-- Revisão no app ou no Telegram, publicação em YouTube, TikTok, Instagram e Facebook, métricas e aprendizado com as suas decisões. No TikTok, por enquanto o app só publica em privado; para sair público, ele prepara tudo e você posta à mão. [Como cada plataforma funciona](https://www.aiclipper.com.br/pt/features).
+- Revisão no app ou no Telegram, publicação em YouTube, TikTok, Instagram e Facebook, métricas e aprendizado com as suas decisões. No TikTok, por enquanto, ele prepara o vídeo e o texto e você posta à mão. [Como cada plataforma funciona](https://www.aiclipper.com.br/pt/features).
 - **Seus vídeos ficam com você:** gravação, IA, cortes e clipes são feitos no seu computador e nunca passam pelo nosso servidor.
 - **Precisa de uma conta do AI Clipper** (18 anos ou mais), criada no próprio app. Ela guarda os seus registros em texto e as conexões feitas sem chaves.
 - Português, English e Español. Tema escuro e claro.
@@ -55,7 +55,7 @@ Este repositório só tem os arquivos de instalação; o código-fonte é privad
 
 ### English
 
-AI Clipper cuts live streams and videos into vertical clips with AI, right on your computer. You review and approve; it publishes to YouTube, TikTok, Instagram and Facebook. **[Download the latest version](https://github.com/Gabriel-Bastiani/ai-clipper-download/releases/latest)**: under Assets, download only `AI-Clipper-Setup-X.Y.Z.exe`, run it and follow the screens; the other files are for automatic updates (the app is available in English). Install once: new versions arrive and install automatically on start, verified by digital signature (no GitHub account needed). For now, TikTok posts made by the app are private; to post publicly, the app prepares everything and you post by hand.
+AI Clipper cuts live streams and videos into vertical clips with AI, right on your computer. You review and approve; it publishes to YouTube, TikTok, Instagram and Facebook. **[Download the latest version](https://github.com/Gabriel-Bastiani/ai-clipper-download/releases/latest)**: under Assets, download only `AI-Clipper-Setup-X.Y.Z.exe`, run it and follow the screens; the other files are for automatic updates (the app is available in English). Install once: new versions arrive and install automatically on start, verified by digital signature (no GitHub account needed). On TikTok, for now, the app prepares the video and the text and you post by hand.
 
 Your videos, clips and keys stay on your computer. An AI Clipper account (18 or older) is required: the server keeps the account, your text records and the connections made without keys, and receives public facts about the channels you clip and error reports. See the [Privacy Policy](https://www.aiclipper.com.br/en/privacy).
 
@@ -63,7 +63,7 @@ Free today. Some features may become paid in the future, always with notice firs
 
 ### Español
 
-AI Clipper corta directos y vídeos en clips verticales con IA, directamente en tu ordenador. Tú revisas y apruebas; publica en YouTube, TikTok, Instagram y Facebook. **[Descarga la última versión](https://github.com/Gabriel-Bastiani/ai-clipper-download/releases/latest)**: en Assets, descarga solo `AI-Clipper-Setup-X.Y.Z.exe`, ábrelo y sigue las pantallas; los otros archivos son para las actualizaciones automáticas (la aplicación está en español). Instalas una vez: las versiones nuevas llegan y se instalan solas al iniciar, verificadas por firma digital (sin cuenta de GitHub). Por ahora, lo que la aplicación publica en TikTok sale en privado; para publicarlo en público, ella prepara todo y tú lo subes a mano.
+AI Clipper corta directos y vídeos en clips verticales con IA, directamente en tu ordenador. Tú revisas y apruebas; publica en YouTube, TikTok, Instagram y Facebook. **[Descarga la última versión](https://github.com/Gabriel-Bastiani/ai-clipper-download/releases/latest)**: en Assets, descarga solo `AI-Clipper-Setup-X.Y.Z.exe`, ábrelo y sigue las pantallas; los otros archivos son para las actualizaciones automáticas (la aplicación está en español). Instalas una vez: las versiones nuevas llegan y se instalan solas al iniciar, verificadas por firma digital (sin cuenta de GitHub). En TikTok, por ahora, la aplicación prepara el vídeo y el texto y tú lo publicas a mano.
 
 Tus vídeos, clips y claves se quedan en tu ordenador. Se necesita una cuenta de AI Clipper (18 años o más): el servidor guarda la cuenta, tus registros en texto y las conexiones hechas sin claves, y recibe datos públicos sobre los canales que cortas e informes de error. Mira la [Política de Privacidad](https://www.aiclipper.com.br/es/privacy).
 
